@@ -84,3 +84,7 @@ defaults delete com.timfs.keyboardlock
 | `icon/draw.swift` | Draws the logo |
 
 `./build.sh` runs the tests, builds the app and installs it in `~/Applications`.
+
+## License
+
+[MIT](LICENSE)
